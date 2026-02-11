@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'add_task_screen.dart';
+import 'package:taskio/widgets/task_list.dart';
 
 class TaskScreen extends StatelessWidget {
   const TaskScreen({super.key});
@@ -65,20 +66,5 @@ class TasksList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(children: [TaskTile(), TaskTile(), TaskTile()]);
-  }
-}
-
-class TaskTile extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return ListTile(
-      title: Text('add the task'),
-      trailing: Checkbox(
-        value: false,
-        onChanged: (bool? newValue) {
-          print("Checkbox tapped: $newValue");
-        },
-      ),
-    );
   }
 }
